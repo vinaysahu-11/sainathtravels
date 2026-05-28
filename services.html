@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link rel="stylesheet" href="styles.css"/>
+<title>Elite Services | SAINATH TRAVELS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#eff1f4",
+                        "on-tertiary-fixed": "#001a41",
+                        "outline": "#737780",
+                        "on-primary-fixed-variant": "#1f477b",
+                        "primary": "#001e40",
+                        "surface-dim": "#d8dadd",
+                        "on-primary-fixed": "#001b3c",
+                        "on-secondary-fixed-variant": "#004f58",
+                        "surface-container-high": "#e6e8eb",
+                        "sky-gradient-start": "#003366",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#00316e",
+                        "surface-bright": "#f7f9fc",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d5e3ff",
+                        "on-tertiary-container": "#639aff",
+                        "tertiary": "#001d46",
+                        "sky-gradient-end": "#007AFF",
+                        "primary-container": "#003366",
+                        "on-background": "#191c1e",
+                        "on-surface-variant": "#43474f",
+                        "surface-tint": "#3a5f94",
+                        "on-secondary-container": "#00616d",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f2f4f7",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#006875",
+                        "outline-variant": "#c3c6d1",
+                        "tertiary-fixed": "#d8e2ff",
+                        "inverse-primary": "#a7c8ff",
+                        "secondary-container": "#00e3fd",
+                        "on-primary-container": "#799dd6",
+                        "surface-container": "#eceef1",
+                        "on-secondary-fixed": "#001f24",
+                        "inverse-surface": "#2d3133",
+                        "primary-fixed-dim": "#a7c8ff",
+                        "surface": "#f7f9fc",
+                        "on-surface": "#191c1e",
+                        "surface-variant": "#e0e3e6",
+                        "deep-navy": "#001F3F",
+                        "secondary-fixed": "#9cf0ff",
+                        "error-container": "#ffdad6",
+                        "glass-white": "rgba(255, 255, 255, 0.7)",
+                        "secondary-fixed-dim": "#00daf3",
+                        "surface-container-highest": "#e0e3e6",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#adc6ff",
+                        "on-tertiary-fixed-variant": "#004493",
+                        "background": "#f7f9fc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-padding-desktop": "120px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "section-padding-mobile": "64px",
+                        "margin-safe": "40px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Manrope"],
+                        "display-lg": ["Manrope"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 20px 40px rgba(0, 51, 102, 0.05);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 30px 60px rgba(0, 51, 102, 0.1);
+            background: rgba(255, 255, 255, 0.85);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #003366 0%, #007AFF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .button-gradient {
+            background: linear-gradient(135deg, #003366 0%, #007AFF 100%);
+            transition: opacity 0.3s ease;
+        }
+        .button-gradient:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-glass-white backdrop-blur-md dark:bg-primary/80 border-b border-white/30 dark:border-white/10 shadow-sm">
+<div class="flex justify-between items-center px-gutter py-4 max-w-7xl mx-auto">
+<div class="font-display-lg text-headline-md tracking-tighter text-primary dark:text-on-primary">
+                SAINATH TRAVELS
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="index.html">Home</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-secondary-container dark:text-secondary-fixed font-bold border-b-2 border-secondary-container" href="services.html">Services</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="destinations.html">Destinations</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="reviews.html">Reviews</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="contact.html">Contact</a>
+</div>
+<button class="scale-95 active:scale-90 transition-transform px-6 py-2 rounded-full button-gradient text-white font-label-md text-label-md uppercase tracking-widest">
+                Book Now
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-32 pb-24 px-gutter overflow-hidden bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto flex flex-col items-center text-center relative z-10">
+<span class="font-label-md text-label-md text-secondary tracking-widest uppercase mb-4 block">World-Class Logistics</span>
+<h1 class="font-display-lg text-headline-lg md:text-display-lg text-primary max-w-4xl leading-tight mb-8">
+                Seamless Travel Solutions for the <span class="text-gradient">Elite Explorer</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-12">
+                From luxury flight bookings to complex visa processing, we provide a comprehensive suite of travel services designed for total peace of mind.
+            </p>
+</div>
+<!-- Decorative background elements -->
+<div class="absolute top-0 right-0 w-1/3 h-full bg-primary-fixed/20 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-1/4 h-full bg-secondary-container/10 blur-[100px] rounded-full translate-y-1/2 -translate-x-1/2"></div>
+</header>
+<!-- Services Bento Grid -->
+<main class="max-w-7xl mx-auto px-gutter pb-section-padding-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Flight Ticket Booking -->
+<div class="md:col-span-8 group overflow-hidden rounded-xl glass-card relative p-8 flex flex-col justify-between h-[450px]">
+<div class="absolute inset-0 z-0">
+<img alt="Flights" class="w-full h-full object-cover opacity-20 group-hover:scale-105 transition-transform duration-700" data-alt="A wide-angle, high-end photograph of a luxury private jet wing gliding above a thick layer of soft white clouds during sunset. The lighting is warm and golden, reflecting off the polished white fuselage. The scene conveys ultimate luxury and quiet sophistication, matching a premium light-mode travel UI aesthetic with expansive space and serene corporate atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIOAvVRrjLw6jlbLp2P2OzOfkuBex1B3kj2nwnHDZuOCvx8qVR5JnNXauBTNRXpk7-bhTm5z6GR8cbbDsC2UGIJXsm9x64lzOQcPYrFBEy_GbRZBE2FxAjpkcEIN0Dyih3RNtBPF8Ny0O6wiL_1Gr_tyW6ogCljnXKqbx_L2ufOOv2_7dyIm-piVy6fju14ztvqwHo-EtRikL1_9FI0yw_OpUMxF5cCj9inqYc9TnMCt84Q03mq_7ggRI8wJqGrZdeX25fvO18VinW"/>
+</div>
+<div class="relative z-10">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary" data-weight="fill">flight_takeoff</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Flight Ticket Booking</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+                        Global connectivity with major carriers. From First Class suites to efficient business travel, we curate your journey with priority seating and lounge access.
+                    </p>
+</div>
+<div class="relative z-10 flex items-center gap-4">
+<button class="px-8 py-4 rounded-full button-gradient text-white font-label-md text-label-md uppercase tracking-widest shadow-lg">Inquire Now</button>
+<a class="font-label-md text-label-md text-primary flex items-center gap-2 group/link" href="#">
+                        Learn More <span class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Railway Ticket Booking -->
+<div class="md:col-span-4 glass-card p-8 flex flex-col h-[450px]">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary" data-weight="fill">train</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Railway Ticketing</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-auto">
+                    Confirmed berths for high-speed rail and luxury train journeys across the subcontinent. We handle the complexities of waitlists and tatkal bookings for you.
+                </p>
+<button class="mt-8 w-full py-4 border-2 border-primary/20 rounded-full font-label-md text-label-md uppercase tracking-widest hover:bg-primary/5 transition-colors">Book Trains</button>
+</div>
+<!-- Hotel & Cruise -->
+<div class="md:col-span-4 glass-card p-8 flex flex-col h-[480px] bg-gradient-to-br from-white to-primary-fixed/20">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary" data-weight="fill">hotel</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Hotel &amp; Cruise</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                    Curated stays at 5-star properties and ultra-luxury cruise itineraries. Enjoy exclusive perks like room upgrades and late check-outs.
+                </p>
+<div class="flex-grow rounded-xl overflow-hidden mb-6">
+<img alt="Luxury Hotel" class="w-full h-full object-cover" data-alt="A luxurious infinity pool overlooking the Mediterranean sea at dusk. The architecture is minimalist with clean white lines and glass railings. The lighting is soft blue and lavender, creating a tranquil, sophisticated resort vibe. High-end hospitality and serene vacation atmosphere with premium photography quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcYeu0279_LvyUl__9MjOIsRzmU7fN8YT_QEaEbzv8p7aC8K-tCgTTBcASFCA-9bA5RyOntpmBMqQqlS2Gut33kUKSqZNpMBUhIzqe2T46mxqWGiCP9t-XyqK3WD14p-UTIW9mWUmj_Y3q4mw94qOjMfoddXr6iJlm-FO4SYdxzJvOWRmnNPgs2u69JPYQ-0Q0Fmj3V-H5QzcYfjYmq7o4CZqWxEqySvA_OlHkVY3VVENDaAcc_xIZTrDplgN9cOIu9B7b1GYcvJT2"/>
+</div>
+<button class="w-full py-4 border-2 border-primary/20 rounded-full font-label-md text-label-md uppercase tracking-widest">Inquire</button>
+</div>
+<!-- Holiday Packages -->
+<div class="md:col-span-8 glass-card p-8 flex flex-col md:flex-row gap-8 h-auto md:h-[480px]">
+<div class="flex-1 flex flex-col justify-center">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary" data-weight="fill">beach_access</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Holiday Packages</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                        Bespoke itineraries crafted for families, couples, and solo travelers. From Himalayan retreats to European tours, our packages include every fine detail.
+                    </p>
+<div class="flex items-center gap-6">
+<button class="px-8 py-4 rounded-full button-gradient text-white font-label-md text-label-md uppercase tracking-widest shadow-lg">View Packages</button>
+<span class="text-primary font-bold">Starting from $1,299</span>
+</div>
+</div>
+<div class="w-full md:w-1/2 rounded-2xl overflow-hidden">
+<img alt="Holidays" class="w-full h-full object-cover" data-alt="A scenic alpine landscape with a crystal-clear turquoise lake and snow-capped mountain peaks in the distance. A luxury lodge sits nestled in the pine forest. The aesthetic is bright, airy, and pristine, showcasing high-end travel and adventure. The lighting is crisp daylight, highlighting the natural beauty and exclusive destination feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDce1nUqMGFKQyeoaf6ziE31uUr2XGtlpId83kFpueW_-swPOknZUQFq5l8VDghWx5WXM3tpcdyjsu4YOgi1sYAo5s8MrhD_Ji__9NwsC3t_-d7LBdR6E9jJiwUmhyI2VNfAH5GesSYXi6fbK3GddJudFG-wsGhbl1S_VXDRvWfmLFml2AtCLKPje0uWpjPqC7zmYVoeJcglb2_ImjdUmpe0WYR7aJL-2V_sfF9n7YJZrdWqEoVWHqqKVo1-gm9z9umnfb2cCN8NP7k"/>
+</div>
+</div>
+<!-- Money Transfer & Financials -->
+<div class="md:col-span-6 glass-card p-8 flex flex-col">
+<div class="flex items-start justify-between mb-8">
+<div>
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary" data-weight="fill">payments</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Nepal Money Transfer</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Secure, instant, and reliable cross-border remittances.</p>
+</div>
+<span class="bg-secondary/10 text-secondary px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Fast Track</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-6 bg-surface-container-low rounded-xl">
+<div class="text-display-lg text-primary/10 font-bold mb-[-20px]">01</div>
+<p class="font-bold text-primary">Competitive Rates</p>
+<p class="text-sm text-on-surface-variant">Best market conversion for NRs.</p>
+</div>
+<div class="p-6 bg-surface-container-low rounded-xl">
+<div class="text-display-lg text-primary/10 font-bold mb-[-20px]">02</div>
+<p class="font-bold text-primary">Direct Bank Dep</p>
+<p class="text-sm text-on-surface-variant">All major banks in Nepal covered.</p>
+</div>
+</div>
+<button class="mt-8 w-full py-4 border-2 border-primary/20 rounded-full font-label-md text-label-md uppercase tracking-widest">Transfer Now</button>
+</div>
+<!-- Visa & Legal -->
+<div class="md:col-span-6 glass-card p-8 flex flex-col bg-primary text-on-primary">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary-container" data-weight="fill">verified_user</span>
+</div>
+<h2 class="font-headline-md text-headline-md mb-4">Visa, Passport &amp; Legal Services</h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-center gap-4 border-b border-white/10 pb-4">
+<span class="material-symbols-outlined text-secondary-container">assignment</span>
+<span class="font-body-md">Global Visa Processing &amp; Documentation</span>
+</div>
+<div class="flex items-center gap-4 border-b border-white/10 pb-4">
+<span class="material-symbols-outlined text-secondary-container">badge</span>
+<span class="font-body-md">New Passport &amp; Renewal Assistance</span>
+</div>
+<div class="flex items-center gap-4 border-b border-white/10 pb-4">
+<span class="material-symbols-outlined text-secondary-container">description</span>
+<span class="font-body-md">PAN Card &amp; Rent Agreement Services</span>
+</div>
+</div>
+<button class="mt-auto w-full py-4 bg-white text-primary rounded-full font-label-md text-label-md uppercase tracking-widest hover:bg-secondary-fixed transition-colors">Start Application</button>
+</div>
+<!-- Transport & Bus -->
+<div class="md:col-span-12 glass-card p-8 flex flex-col md:flex-row items-center gap-12">
+<div class="w-full md:w-1/3">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary" data-weight="fill">directions_bus</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Car &amp; Bus Rentals</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        Premium fleet for group travel, weddings, or corporate events. Choose from luxury sedans to 45-seater executive coaches.
+                    </p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-on-surface-variant"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Chauffeur Driven</li>
+<li class="flex items-center gap-2 text-on-surface-variant"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Fully Air Conditioned</li>
+<li class="flex items-center gap-2 text-on-surface-variant"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> GPS Tracked Fleet</li>
+</ul>
+<button class="w-full py-4 button-gradient text-white rounded-full font-label-md text-label-md uppercase tracking-widest">Rent a Vehicle</button>
+</div>
+<div class="w-full md:w-2/3 grid grid-cols-2 gap-4">
+<div class="aspect-[4/3] rounded-2xl overflow-hidden">
+<img alt="Bus Rental" class="w-full h-full object-cover" data-alt="A sleek white modern luxury bus parked in a contemporary architectural setting with clean grey pavements and glass buildings. Bright daylight lighting, clear skies, and a focus on premium group travel transport. Professional photography with high contrast and sharp details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvaYStkhuweAtoFXlSP_ESQjwxtoKRNMnZkKlzl4EO1QQFghe7vvdNRV97-qYKpQu04uk1tjJrpEkfTt0GyUytSZ3jrBkchWCv-ZvSqb2X9J9yB0L7Yjss7DCI05bDK_0ncrtUz_vr46-dN0RuWD55MeQppibL4JP_HzpMrHB4gua06afge5mnfVxNqvF3JsMA7UoiO5rjeQTTLiJICL5kcmEQjyMf7CfNURExwJzu5XbSOe85lZDF2ZUmGOMvRGwDhgjvj45Dz81G"/>
+</div>
+<div class="aspect-[4/3] rounded-2xl overflow-hidden">
+<img alt="Car Rental" class="w-full h-full object-cover" data-alt="A black luxury sedan driving through a scenic coastal road during golden hour. The motion is captured with a slight blur in the background, focusing on the polished reflection of the car. Sophisticated, elite car rental service atmosphere with warm, expensive lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJSOaNnPPlw6bf4uenUYcsV2Ih483hyect-nyeijkPm0VMElvHsci2fZ1F0Y75BmpOSwCF-jqemOK1F5wEEKx0q6UR2Ej6KDTJDvOCauCsV_7YNmTgjb3abh3ygVttFYeuVhbI_UYUtCfO834J0fPA0-4lRxBFoIsy0sHueMBOx-gqXlcQoff01GE4Xgc-cQr34M80A6g2jQ4FagbNUmZN5C3VvcvbMBtfMaT7d8F2qrFB1ydxBZ60qFserkN-9ZoZ7fVuQEe0R5gs"/>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Support CTA Section -->
+<section class="max-w-7xl mx-auto px-gutter mb-section-padding-desktop">
+<div class="bg-primary-container rounded-3xl p-12 text-center text-on-primary-container relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="font-headline-lg text-headline-lg text-white mb-6">Can't find what you're looking for?</h3>
+<p class="font-body-lg text-body-lg text-on-primary-container max-w-2xl mx-auto mb-10">
+                    Our concierge team is available 24/7 to assist with bespoke travel requests and custom logistics solutions.
+                </p>
+<div class="flex flex-col md:flex-row justify-center gap-4">
+<button class="px-10 py-5 bg-white text-primary rounded-full font-label-md text-label-md uppercase tracking-widest font-bold shadow-xl hover:scale-105 transition-transform">Contact Expert</button>
+<button class="px-10 py-5 border-2 border-white/20 text-white rounded-full font-label-md text-label-md uppercase tracking-widest hover:bg-white/10 transition-colors">Request Callback</button>
+</div>
+</div>
+<!-- Decorative circle -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-secondary-container/20 rounded-full blur-[80px]"></div>
+<div class="absolute -bottom-24 -left-24 w-64 h-64 bg-primary/40 rounded-full blur-[80px]"></div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-deep-navy w-full">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter py-section-padding-mobile md:py-12 max-w-7xl mx-auto">
+<div class="mb-8 md:mb-0">
+<div class="font-headline-md text-headline-md text-on-primary mb-2">SAINATH TRAVELS</div>
+<p class="text-on-primary/60 font-body-md max-w-xs">Elite Global Experiences since 2004. Your journey, our commitment.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mb-8 md:mb-0">
+<a class="font-body-md text-body-md text-on-primary-container hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-primary-container hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-primary-container hover:text-white transition-colors" href="#">Luxury Partners</a>
+<a class="font-body-md text-body-md text-on-primary-container hover:text-white transition-colors" href="#">Careers</a>
+</div>
+<div class="text-right">
+<p class="font-body-md text-body-md text-on-primary">© 2024 SAINATH TRAVELS. Elite Global Experiences.</p>
+<div class="flex gap-4 justify-center md:justify-end mt-4">
+<span class="material-symbols-outlined text-secondary-fixed cursor-pointer">social_leaderboard</span>
+<span class="material-symbols-outlined text-secondary-fixed cursor-pointer">language</span>
+<span class="material-symbols-outlined text-secondary-fixed cursor-pointer">share</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll interaction for glass cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                // Potential for subtle JS animations if needed
+            });
+        });
+
+        // Simple sticky header logic for shadow
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+                nav.classList.remove('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.classList.add('shadow-sm');
+            }
+        });
+    </script>
+</body></html>

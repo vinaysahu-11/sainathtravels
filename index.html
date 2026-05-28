@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SAINATH TRAVELS | Elite Global Experiences</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#e0e3e6",
+                        "on-tertiary-fixed-variant": "#004493",
+                        "on-secondary-fixed-variant": "#004f58",
+                        "background": "#f7f9fc",
+                        "secondary-fixed": "#9cf0ff",
+                        "inverse-primary": "#a7c8ff",
+                        "surface-container": "#eceef1",
+                        "surface-bright": "#f7f9fc",
+                        "glass-white": "rgba(255, 255, 255, 0.7)",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "primary": "#001e40",
+                        "tertiary": "#001d46",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#2d3133",
+                        "surface-container-high": "#e6e8eb",
+                        "error": "#ba1a1a",
+                        "sky-gradient-end": "#007AFF",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#003366",
+                        "surface-tint": "#3a5f94",
+                        "on-tertiary-fixed": "#001a41",
+                        "sky-gradient-start": "#003366",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#001b3c",
+                        "deep-navy": "#001F3F",
+                        "on-primary-container": "#799dd6",
+                        "outline": "#737780",
+                        "surface-container-low": "#f2f4f7",
+                        "on-secondary-fixed": "#001f24",
+                        "on-secondary-container": "#00616d",
+                        "secondary": "#006875",
+                        "tertiary-fixed": "#d8e2ff",
+                        "secondary-container": "#00e3fd",
+                        "primary-fixed-dim": "#a7c8ff",
+                        "surface": "#f7f9fc",
+                        "on-surface-variant": "#43474f",
+                        "inverse-on-surface": "#eff1f4",
+                        "on-primary-fixed-variant": "#1f477b",
+                        "tertiary-fixed-dim": "#adc6ff",
+                        "on-background": "#191c1e",
+                        "surface-dim": "#d8dadd",
+                        "on-surface": "#191c1e",
+                        "tertiary-container": "#00316e",
+                        "on-tertiary-container": "#639aff",
+                        "primary-fixed": "#d5e3ff",
+                        "surface-variant": "#e0e3e6",
+                        "secondary-fixed-dim": "#00daf3",
+                        "outline-variant": "#c3c6d1",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "section-padding-desktop": "120px",
+                        "section-padding-mobile": "64px",
+                        "base": "8px",
+                        "margin-safe": "40px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Manrope"],
+                        "label-md": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "display-lg": ["Manrope"],
+                        "headline-lg": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 20px 40px rgba(0, 51, 102, 0.05);
+        }
+        .nav-glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #00E3FD 0%, #007AFF 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-gradient:hover {
+            filter: brightness(1.1);
+            transform: translateY(-1px);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #001e40 0%, #007AFF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-zoom {
+            transition: transform 1.5s ease-out;
+        }
+        .hero-section:hover .hero-zoom {
+            transform: scale(1.05);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .masonry-grid {
+            column-count: 3;
+            column-gap: 24px;
+        }
+        @media (max-width: 1024px) { .masonry-grid { column-count: 2; } }
+        @media (max-width: 640px) { .masonry-grid { column-count: 1; } }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 24px;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 nav-glass border-b border-white/30 shadow-sm transition-all duration-300" id="main-nav">
+<div class="flex justify-between items-center px-gutter py-4 max-w-7xl mx-auto">
+<a class="font-display-lg text-headline-md tracking-tighter text-primary" href="#">SAINATH TRAVELS</a>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-secondary-container font-bold border-b-2 border-secondary-container" href="index.html">Home</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="services.html">Services</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="destinations.html">Destinations</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="reviews.html">Reviews</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="contact.html">Contact</a>
+</nav>
+<button class="btn-gradient text-white px-6 py-2.5 rounded-full font-label-md text-label-md uppercase tracking-wide scale-95 active:scale-90 transition-transform">
+                Book Now
+            </button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden hero-section pt-20" id="home">
+<div class="absolute inset-0 z-0">
+<img alt="Luxury Travel Hero" class="w-full h-full object-cover hero-zoom" src="https://lh3.googleusercontent.com/aida/ADBb0uhvfqX_Eknh6pddRm8Ts8KKVTHV3hU7OONHW8Pe-WlcEgU_Tu61sq-vI-XRYw24ssPK4LDYgva9AWl0gy5u51x-kj6ya95ZFry9Kc7kBUPar4oygUGMre7e3GJgjS78TR7ElUfYAcW_WB7qBT4T7LIm6VgOV4l9Lndhyk6EyOd2-Ls-LjHOrNKbudgluYjxJLyVhNe4Vwp4pL59Qcs5V-0qN-6TpI9A_c_c-j4FBWyAa7YxllDx8UhS1I6Z"/>
+<div class="absolute inset-0 bg-gradient-to-b from-primary/30 via-transparent to-background"></div>
+</div>
+<div class="relative z-10 text-center max-w-4xl px-gutter">
+<h1 class="font-display-lg text-display-lg text-white mb-6 drop-shadow-2xl">
+                Explore The World With <span class="text-secondary-container">Trusted</span> Travel Experts
+            </h1>
+<p class="font-body-lg text-body-lg text-white/90 mb-10 max-w-2xl mx-auto drop-shadow-md">
+                Affordable Flights, Tours, Hotels &amp; Documentation Services. Your journey to excellence starts here.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+<a class="btn-gradient text-white px-10 py-4 rounded-full font-label-md text-label-md uppercase tracking-widest flex items-center gap-2 shadow-xl" href="#booking">
+                    Book Now <span class="material-symbols-outlined">north_east</span>
+</a>
+<a class="glass-white px-10 py-4 rounded-full font-label-md text-label-md uppercase tracking-widest text-primary flex items-center gap-2 border border-white/50 hover:bg-white transition-all shadow-xl" href="https://wa.me/910000000000">
+                    WhatsApp Us <span class="material-symbols-outlined">chat</span>
+</a>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-white text-4xl">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- Sainath Tours and Travels Info (Google Maps Data) -->
+<section class="max-w-2xl mx-auto my-12 p-6 bg-white rounded-xl shadow-lg border">
+    <h2 class="text-2xl font-bold mb-2">SAINATH TOURS AND TRAVELS</h2>
+    <div class="mb-2">Shop No G-15, Prathavi Emeralld, Narhe Ambegaon Rd, Mokarwadi, Narhe, Pune, Maharashtra 411041</div>
+    <div class="mb-2 font-semibold text-green-700">Open 24 hours</div>
+    <div class="mb-2">
+        <a href="https://wa.me/919673732736" target="_blank" class="text-blue-600 underline flex items-center gap-2">
+            <span class="material-symbols-outlined" style="font-size:20px;vertical-align:middle;">call</span>
+            096737 32736 (WhatsApp)
+        </a>
+    </div>
+    <div class="mb-2">
+        <iframe src="https://www.google.com/maps?q=Shop+No+G-15,+SAINATH+TOURS+AND+TRAVELS,+Prathavi+Emeralld,+Narhe+Ambegaon+Rd,+Narhe,+Pune,+Maharashtra+411041&output=embed" width="100%" height="300" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</section>
+<!-- Premium Services Section -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-surface px-gutter overflow-hidden" id="services">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Elite Travel Services</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Everything you need for a seamless journey, handled with professional precision.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Service Cards -->
+<div class="glass-card p-8 rounded-xl group hover:-translate-y-2 transition-all duration-300">
+<div class="w-14 h-14 bg-primary-container/10 rounded-lg flex items-center justify-center mb-6 text-primary-container group-hover:bg-primary-container group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">flight_takeoff</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Flight &amp; Rail Booking</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Instant confirmations for domestic and international flights, plus hassle-free railway and bus reservations.</p>
+</div>
+<div class="glass-card p-8 rounded-xl group hover:-translate-y-2 transition-all duration-300">
+<div class="w-14 h-14 bg-primary-container/10 rounded-lg flex items-center justify-center mb-6 text-primary-container group-hover:bg-primary-container group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">hotel</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Hotel &amp; Cruise Booking</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Stay at the world's most luxurious properties or set sail on elite cruises with our exclusive partner rates.</p>
+</div>
+<div class="glass-card p-8 rounded-xl group hover:-translate-y-2 transition-all duration-300">
+<div class="w-14 h-14 bg-primary-container/10 rounded-lg flex items-center justify-center mb-6 text-primary-container group-hover:bg-primary-container group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">luggage</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Holiday Packages</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Tailor-made itineraries for family vacations, honeymoons, and solo explorations across the globe.</p>
+</div>
+<div class="glass-card p-8 rounded-xl group hover:-translate-y-2 transition-all duration-300">
+<div class="w-14 h-14 bg-primary-container/10 rounded-lg flex items-center justify-center mb-6 text-primary-container group-hover:bg-primary-container group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">description</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Visa &amp; Documentation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Expert assistance for Visa, Passport, PAN cards, and legal documentation like Rent Agreements.</p>
+</div>
+<div class="glass-card p-8 rounded-xl group hover:-translate-y-2 transition-all duration-300">
+<div class="w-14 h-14 bg-primary-container/10 rounded-lg flex items-center justify-center mb-6 text-primary-container group-hover:bg-primary-container group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">payments</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Nepal Money Transfer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Secure, lightning-fast money transfers to Nepal with the best exchange rates and zero hidden fees.</p>
+</div>
+<div class="glass-card p-8 rounded-xl group hover:-translate-y-2 transition-all duration-300">
+<div class="w-14 h-14 bg-primary-container/10 rounded-lg flex items-center justify-center mb-6 text-primary-container group-hover:bg-primary-container group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">car_rental</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Vehicle Rentals</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Premium vehicle rental services for local city tours or long-distance intercity travels.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Popular Destinations Section -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-white px-gutter" id="destinations">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Curated Destinations</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Handpicked locations for the discerning traveler looking for unique stories.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 hover:gap-3 transition-all">
+                    Explore All Destinations <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Dubai -->
+<div class="relative overflow-hidden rounded-2xl group h-[400px]">
+<img alt="Dubai Cityscape" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="An expansive aerial view of the Dubai skyline during sunset, showing the futuristic architecture and the iconic Burj Khalifa. The sky is a gradient of deep orange and violet, reflecting on the glass surfaces of high-rise buildings. The scene is luxurious and technologically advanced, echoing a modern minimalism style." src="https://lh3.googleusercontent.com/aida/ADBb0ugNA_w_On7S5GiZEN8gGYwlMjmgwNQxzSGPxkeOBhM6XqWSkxE2YBCgYqfLuTxjIlDqbqbwSHFUcYioAAygebxcx4gfkWZ1Sx4Z7co1FdvdF5cwhE1SRDMJOkbdZWn0An_aSfss6KS8QkkZC7DMBgxGm5ArpbdwNWx5mmeOv49RWHDVz4bVTsJOW3f9dLg6nM3HjQd30xNQWAO_nij2R1Txko_hehChP00YWCqERizl1l9hsXm8S7WkhzR2"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<div class="bg-white/20 backdrop-blur-md rounded-lg p-4 border border-white/30">
+<h4 class="font-headline-md text-headline-md text-white">Dubai</h4>
+<p class="text-white/80 font-label-md">Modern Luxury &amp; Deserts</p>
+</div>
+</div>
+</div>
+<!-- Bali -->
+<div class="relative overflow-hidden rounded-2xl group h-[400px]">
+<img alt="Bali Beach" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0uilVM8BQZ-ArTbAWW8lCOyXiwBUGRmsrGsmS5iUrhYMOPpDUMib_g9WJv-KCV78sc3VIhVnlRD9hJS603HAfy-029bjC3FmNMc5D9vdCfnPzCrP5EIiFXMkWnBDYuuYPiyPciKF27F4_ogW-uB4oGOEiCRCMbqtI12gUeX7EGc_B_evj5_89BAX5nyahdYdJP6vTs1tSIxtqyr9wsdgEqkrqZIvw5EjidrTL52Z09-V1E7vBzaOZyu8VuIq"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<div class="bg-white/20 backdrop-blur-md rounded-lg p-4 border border-white/30">
+<h4 class="font-headline-md text-headline-md text-white">Bali</h4>
+<p class="text-white/80 font-label-md">Tropical Bliss &amp; Temples</p>
+</div>
+</div>
+</div>
+<!-- Kashmir -->
+<div class="relative overflow-hidden rounded-2xl group h-[400px]">
+<img alt="Kashmir Mountains" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0ujz1m7mH_MUub5KDdQVynV6PI5JhvIoQUY3ufz3Y_q6iSKHE-wZyfcihROX4XpzTSMgomPAc5p5FUESND84PJDU0yUd-NYApy4BMYYtQ-GvsuBAM9bxG590UaHKeRAvqc5d7hshe1muuzgMefgSZG85FOmPK3D8288P9_tA2ZAdYn7GQ7RUFc2LWLkMnP8Uij_aG8BDVAmj1ZZzYkOzMIDz7nB0N5zYtV-Z-akH8ik3HTNIDEU6dVSXojub"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<div class="bg-white/20 backdrop-blur-md rounded-lg p-4 border border-white/30">
+<h4 class="font-headline-md text-headline-md text-white">Kashmir</h4>
+<p class="text-white/80 font-label-md">Paradise on Earth</p>
+</div>
+</div>
+</div>
+<!-- Thailand -->
+<div class="relative overflow-hidden rounded-2xl group h-[400px]">
+<img alt="Thailand Islands" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A cinematic shot of crystal clear turquoise waters surrounding limestone karsts in Thailand. Traditional longtail boats rest on a pristine white sand beach, with lush tropical jungle in the background. The lighting is bright and summery, evoking a sense of calm confidence and elite exploration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcgSjqWUDM0vIxeK8UJHq8IqqjyHS36tg5nX17fCA89u6_rKLq656AujfJ5xdsfc3gS99_iSYkP_kkO6iQcj8moTxs79mesEen0ZVK3WbJW_pnT2n2IHNNLDROSGrMovOVN5uXkGP3HH_x4PPBhAcUB3RFKzIHKwW56YzMtj_3VsOjiF5NR7UPsCWL0DDDb1F5_udbb-Zc39-OZL7291NfsxFYEl4FZINQzM7jagOj76jKA2UYcqbqsaNt40PAoVNct89uLTjcq8zd"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<div class="bg-white/20 backdrop-blur-md rounded-lg p-4 border border-white/30">
+<h4 class="font-headline-md text-headline-md text-white">Thailand</h4>
+<p class="text-white/80 font-label-md">Vibrant Culture &amp; Coast</p>
+</div>
+</div>
+</div>
+<!-- Maldives -->
+<div class="relative overflow-hidden rounded-2xl group h-[400px]">
+<img alt="Maldives Resort" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Overwater bungalows in the Maldives stretching out into a translucent azure lagoon. The architecture is sleek and modern, utilizing natural wood and glass. Soft ambient shadows fall across the decking, and the overall mood is serene and impeccably organized, reflecting a high-end luxury lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8clikcWvTqLk5dFXHmQx8N1XJHA5Mm3SDrE5VpZhtkEVpT4FJTlONWVQs7EiUCrlLq3mfghrexRmv0T07tlvVhBjNDTluMsIsJ5mzwHrY0C5MZJu_eEGMg13tKQuA1Um0yTNmdF8zqUgU_ewUUAAz1ugpfIQbylSWTX_zZPQuyKE0qpNW0m-Oef4A2I17nfWF1qqYjAB1jM9-VX5PLaZhlshl_UHM6-OUdiTbFgIcq36i708593YWGVyUnHxGFdHsWovlNkSKvYfD"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<div class="bg-white/20 backdrop-blur-md rounded-lg p-4 border border-white/30">
+<h4 class="font-headline-md text-headline-md text-white">Maldives</h4>
+<p class="text-white/80 font-label-md">Exclusive Overwater Luxury</p>
+</div>
+</div>
+</div>
+<!-- Goa -->
+<div class="relative overflow-hidden rounded-2xl group h-[400px]">
+<img alt="Goa Coast" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A serene dusk scene at a luxury resort in Goa, with coconut palms silhouetted against a golden-pink sky. A high-end infinity pool reflects the colors of the horizon, creating a fluid and layered visual surface. The aesthetic is sophisticated and dependable, emphasizing the clear and organized luxury of high-end travel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG8wr6nbWkacIRgKYDzuLAq3mj2e6tETIUZO6Q3ZaVkPb4rFxeDkiR43pY7T9dmcqFVFbO1TpXK0u7LfrYo0vbrtv2ggxlI-R1KEfOVC-u33XBAiZD1HxdPIjkqqyjsVvoHHkJJjdrIdP6MoGYyCiq4ZSVVhuq-Ou2Jah2fgZIQDarLcG-xmOrKheJMcbLzD5N1ebfNL9tSmULI_OYpf5r4jJQ9e9imJ7oELVnOHwo37O811S9XQozc0KmV-YiwUClvBa2Bqz18nBp"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<div class="bg-white/20 backdrop-blur-md rounded-lg p-4 border border-white/30">
+<h4 class="font-headline-md text-headline-md text-white">Goa</h4>
+<p class="text-white/80 font-label-md">Sunset Shores &amp; Heritage</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us Section -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-primary text-white overflow-hidden relative">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-secondary-container/10 blur-[120px] rounded-full"></div>
+<div class="max-w-7xl mx-auto px-gutter relative z-10">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-8">Why Discerning Travelers Choose SAINATH</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary-container text-3xl">verified</span>
+<div>
+<h4 class="font-bold mb-1">Trusted Agency</h4>
+<p class="text-white/70 text-sm">Government-recognized and industry-accredited for peace of mind.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary-container text-3xl">bolt</span>
+<div>
+<h4 class="font-bold mb-1">Fast Booking</h4>
+<p class="text-white/70 text-sm">Our proprietary systems ensure instant confirmations in real-time.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary-container text-3xl">sell</span>
+<div>
+<h4 class="font-bold mb-1">Affordable Packages</h4>
+<p class="text-white/70 text-sm">Luxury experiences without the luxury price tag.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary-container text-3xl">support_agent</span>
+<div>
+<h4 class="font-bold mb-1">24/7 Support</h4>
+<p class="text-white/70 text-sm">Dedicated travel concierges available at your beck and call.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-square glass-white rounded-3xl p-2 rotate-3 shadow-2xl relative">
+<img alt="Flight in the Sky" class="w-full h-full object-cover rounded-2xl" data-alt="A breathtaking view from a first-class airplane window looking out at a sea of clouds illuminated by the setting sun. The wing of the modern aircraft is sleek and metallic, catching golden highlights. The scene represents clear, visionary global exploration with a sense of calm luxury and high-net-worth travel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdKevulncBcwdy06heFK9tJW9fE8t2PbM16yTbPWZKd_2iNJeUeXhheJmeKcnkuxcKFHG9ChOc65MxwowkldC1jq4w57E48KWTJ_ZFjMJjUnXPCQGSVXjHH1tZz8txDvfzT2nWr1ILqaTSNPc_AwHVU6CGeVezbh1W68QmzSyaZ1r5gPI832v6R_bLZeK4bLIwi6r68-3Eqm9RUBh68VZRzLK4FOhgTFUhGsFC6WxvcbDZqjbfcZswaHDf4srTKoit6PkBsZw2Qlw6"/>
+</div>
+<div class="absolute -bottom-8 -left-8 glass-white p-6 rounded-2xl shadow-xl -rotate-6 hidden md:block">
+<div class="flex items-center gap-4">
+<div class="bg-secondary-container text-primary p-3 rounded-full">
+<span class="material-symbols-outlined">security</span>
+</div>
+<div>
+<p class="font-bold text-primary">100% Secure</p>
+<p class="text-primary/60 text-xs">Payment Guarantee</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Travel Gallery Section -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-surface px-gutter" id="gallery">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">The Global Portfolio</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Snapshots of the elite lifestyle we create for our clients.</p>
+</div>
+<div class="masonry-grid">
+<div class="masonry-item rounded-xl overflow-hidden group">
+<img alt="Gallery 1" class="w-full h-auto group-hover:scale-105 transition-transform duration-500" data-alt="A tranquil Zen temple in Kyoto, Japan, surrounded by vibrant autumn maples in shades of red and orange. The architecture is detailed and traditional, set against a backdrop of mist-covered hills. The visual style is modern minimalist, emphasizing negative space and a sense of luxury tranquility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWYE5RnO_TyOBePLfpfZHd9Pf4mcjG4HvgoOt1NvzGmlaAvpbKRTd7IPjdx-lQBU1JiZzjfTibt3cBu2d3bK0GB0nP3HGclskz2D1lQkpqdCUUVZytiT6zR51hB_2QmWKi5zFR9lu6E59DQFlgFk2s5CUDS94xlnV8gggkntzX5Jy_6tKkB3bQ-mkwn1thX0552f_s-sBf0WPc-gG49i1dWGsjJMU_AXSUad9c_pDVzw0tHboR5FzZ62m9fEahHPIirsI9J5G8Iwhs"/>
+</div>
+<div class="masonry-item rounded-xl overflow-hidden group">
+<img alt="Gallery 2" class="w-full h-auto group-hover:scale-105 transition-transform duration-500" data-alt="A pristine high-altitude lake in the Swiss Alps, reflecting the snow-capped peaks in its crystal-clear water. A small wooden boat is moored at a minimalist dock. The lighting is high-key and crisp, following an Apple-inspired layout density with expansive white space and clear horizons." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZl2zYWIZrFfTEO3dW2TGzEJq6u4x8vpbyFGJGLikO3fc7gU0k7PUvTkFzhJxsFwT5hXdqbhhfYK1lZqxt8jGlsOwA_xAguvVbBG8erjWg11QFoGS5Toxry62tRmqKsUz6t8TziFhpwYkduin8wfZ4KOQOuOd1pE1w3RPQeH9WXtIo75XUnPbdPa71WUo1nwHTkJLVSIBjzWbUTs4rPq3VyTMj0cc6N9muU1H9Hw1XQiVPU1iFhbt7dywR6ed4zM2iTsEhbkqA4M4d"/>
+</div>
+<div class="masonry-item rounded-xl overflow-hidden group">
+<img alt="Gallery 3" class="w-full h-auto group-hover:scale-105 transition-transform duration-500" data-alt="A luxury yacht sailing through the Mediterranean at golden hour. The wake of the boat creates a fluid, layered pattern in the deep navy water. The atmosphere is sophisticated and elite, representing the pinnacle of international travel for high-net-worth individuals seeking seamless experiences." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrejlMrdwG1pfC8PpvuStDWQAKimpurOwSHHBgs4Wnb0F0fOEruotcLPB1OmSf-tmi_mVsshvTiZOuUxRJBmtTZY8CA63yaeA-5qwleBmEwPVBPNGLns3XJ7VBquWfQVITULMvMiJSjr9AXia0azMldwNnJf3IuT82exMQAAd-9zDrl5qQ9TtkQYZZHQeIy3eKPxFgFpudhAntJwoTV79xSsumHWY5TsDFmjODgoMyvTBElbvG1bWWs9SPyYf5u8M3XikqJRqVdb2_"/>
+</div>
+<div class="masonry-item rounded-xl overflow-hidden group">
+<img alt="Gallery 4" class="w-full h-auto group-hover:scale-105 transition-transform duration-500" data-alt="The Northern Lights dancing over a glass igloo resort in Finnish Lapland. The vibrant green aurora contrasts with the deep navy night sky. The scene is visionary and excitement-evoking, providing a transparent and organized view of a once-in-a-lifetime elite travel experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBEsfhaF25hs5A0-VYrv3AiSrNKIQRgMrXIdOASWUjyaqjbE1Qoyu_nRT-M-RRYVNDRSTVfhua3E8mzSJcAX2oV6nQW_8rkeIl5ZWMDda_d-8ZtEXjJfCy_efPI8TwwDrVz0K7Y9WSKUU_KYJKsx2DnyZQmtQaFVpoZQmy5Dj77fiY_QOUeDkIP-s7LhFZZ-21yr6b8Q7ptg3wACvBTqrsjrXftoRfcsi1npdQrce36EOabVFJo5tscZPtCZmzDmORzlFyY8L-lYev"/>
+</div>
+<div class="masonry-item rounded-xl overflow-hidden group">
+<img alt="Gallery 5" class="w-full h-auto group-hover:scale-105 transition-transform duration-500" data-alt="A close-up shot of an elite traveler's essentials: a premium passport, a gold-nibbed pen, and a sleek modern smartwatch, all resting on a white marble surface. The lighting is soft and ambient, creating a sense of sophisticated minimalist luxury through high-end textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB36nbaNWcUE9FhRlaZUQYwvYYe1o83Teb0eOpB2imwxJI7neUw8UnpftFnj4-m7S-91AdsBIKjNksnw9Pg40s97C2mVD2EQbuUgs2Dxv9rqAtC7oF5-gq7UWnGwK3sIcTdfIZfjchqFMmF9iuniGx850utinIUTklfCSYSNx1_aR-JRSIDKzfvr7znqJdDHEwhLrigt4YYMkYIJOt0Zho42ANTLaK9-woCIzkptf755o6Oiv7lW1DhaddwHJixqMPmJ45tfQMpOm6z"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Reviews Section -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-white px-gutter" id="reviews">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Client Testimonials</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Hear from those who have experienced our elite services.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="glass-card p-8 rounded-2xl relative">
+<div class="flex text-[#FFD700] mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic mb-6">"Absolutely flawless experience. Sainath Travels handled our family tour to Bali with such grace. From visas to the best hotels, everything was perfect."</p>
+<div class="flex items-center gap-4 border-t border-primary/10 pt-6">
+<div class="w-12 h-12 bg-secondary-fixed rounded-full flex items-center justify-center font-bold text-on-secondary-fixed">RK</div>
+<div>
+<p class="font-bold text-primary">Rahul Kapoor</p>
+<p class="text-xs opacity-60">Verified Google Reviewer</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-8 rounded-2xl relative">
+<div class="flex text-[#FFD700] mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic mb-6">"Fastest Visa processing I've ever experienced. Their document assistance is top-notch. Highly recommended for international travel needs."</p>
+<div class="flex items-center gap-4 border-t border-primary/10 pt-6">
+<div class="w-12 h-12 bg-tertiary-fixed rounded-full flex items-center justify-center font-bold text-on-tertiary-fixed">SD</div>
+<div>
+<p class="font-bold text-primary">Sneha Deshmukh</p>
+<p class="text-xs opacity-60">Verified Business Account</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-8 rounded-2xl relative">
+<div class="flex text-[#FFD700] mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic mb-6">"Money transfer to Nepal was instant and the rate was much better than bank apps. Using their services for all my travel and money transfers now."</p>
+<div class="flex items-center gap-4 border-t border-primary/10 pt-6">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center font-bold text-on-primary-fixed">AT</div>
+<div>
+<p class="font-bold text-primary">Ankit Thapa</p>
+<p class="text-xs opacity-60">Verified Local Guide</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking Form Section -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-surface px-gutter relative overflow-hidden" id="booking">
+<div class="max-w-7xl mx-auto">
+<div class="grid lg:grid-cols-2 gap-16 items-start">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Start Your Journey</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">Fill out the inquiry form and our travel experts will reach out to you within 24 hours with a personalized proposal.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-primary">phone_in_talk</span>
+</div>
+<span class="font-bold text-primary">+91 96737 32736</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-primary">mail</span>
+</div>
+<span class="font-bold text-primary">info@sainathtravels.com</span>
+</div>
+</div>
+</div>
+<div class="glass-card p-10 rounded-3xl">
+<form action="#" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="col-span-2 md:col-span-1">
+<label class="block text-sm font-bold text-primary mb-2">Full Name</label>
+<input class="w-full bg-surface-container-low border-0 border-b-2 border-primary/10 focus:border-secondary-container focus:ring-0 transition-colors py-3" placeholder="Enter your name" type="text"/>
+</div>
+<div class="col-span-2 md:col-span-1">
+<label class="block text-sm font-bold text-primary mb-2">Phone Number</label>
+<input class="w-full bg-surface-container-low border-0 border-b-2 border-primary/10 focus:border-secondary-container focus:ring-0 transition-colors py-3" placeholder="+91 XXXX XXXX XX" type="tel"/>
+</div>
+<div class="col-span-2 md:col-span-1">
+<label class="block text-sm font-bold text-primary mb-2">Destination</label>
+<input class="w-full bg-surface-container-low border-0 border-b-2 border-primary/10 focus:border-secondary-container focus:ring-0 transition-colors py-3" placeholder="Where do you want to go?" type="text"/>
+</div>
+<div class="col-span-2 md:col-span-1">
+<label class="block text-sm font-bold text-primary mb-2">Travel Date</label>
+<input class="w-full bg-surface-container-low border-0 border-b-2 border-primary/10 focus:border-secondary-container focus:ring-0 transition-colors py-3" type="date"/>
+</div>
+<div class="col-span-2">
+<label class="block text-sm font-bold text-primary mb-2">Message</label>
+<textarea class="w-full bg-surface-container-low border-0 border-b-2 border-primary/10 focus:border-secondary-container focus:ring-0 transition-colors py-3" placeholder="Tell us about your requirements..." rows="4"></textarea>
+</div>
+<div class="col-span-2 pt-4">
+<button class="w-full btn-gradient text-white py-4 rounded-xl font-bold uppercase tracking-widest shadow-lg" type="submit">Send Inquiry</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-primary pt-section-padding-mobile md:pt-20 pb-10">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="grid md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-1 md:col-span-1">
+<h3 class="font-display-lg text-headline-md text-on-primary mb-6">SAINATH TRAVELS</h3>
+<p class="text-on-primary/70 font-body-md mb-6">Redefining luxury travel for the modern explorer. From local transits to global expeditions.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full glass-white flex items-center justify-center hover:bg-secondary-container transition-all" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+<a class="w-10 h-10 rounded-full glass-white flex items-center justify-center hover:bg-secondary-container transition-all" href="#">
+<span class="material-symbols-outlined text-sm">chat</span>
+</a>
+<a class="w-10 h-10 rounded-full glass-white flex items-center justify-center hover:bg-secondary-container transition-all" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-white mb-6">Explore</h4>
+<ul class="space-y-4 text-on-primary/70">
+<li><a class="hover:text-secondary-container transition-colors" href="destinations.html">Popular Tours</a></li>
+<li><a class="hover:text-secondary-container transition-colors" href="services.html">Holiday Packages</a></li>
+<li><a class="hover:text-secondary-container transition-colors" href="gallery.html">Travel Stories</a></li>
+<li><a class="hover:text-secondary-container transition-colors" href="#">Corporate Travel</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-white mb-6">Services</h4>
+<ul class="space-y-4 text-on-primary/70">
+<li><a class="hover:text-secondary-container transition-colors" href="#">Visa Consultation</a></li>
+<li><a class="hover:text-secondary-container transition-colors" href="#">Money Transfers</a></li>
+<li><a class="hover:text-secondary-container transition-colors" href="#">Documentation</a></li>
+<li><a class="hover:text-secondary-container transition-colors" href="#">Car Rentals</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-white mb-6">Newsletter</h4>
+<p class="text-on-primary/70 text-sm mb-4">Subscribe for exclusive travel deals and updates.</p>
+<div class="flex">
+<input class="bg-white/10 border-0 rounded-l-lg text-white w-full focus:ring-secondary-container" placeholder="Email Address" type="email"/>
+<button class="bg-secondary-container text-primary px-4 rounded-r-lg font-bold">Join</button>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-on-primary/50 text-sm">© 2024 SAINATH TRAVELS. Elite Global Experiences.</p>
+<div class="flex gap-8 text-xs text-on-primary/50">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-white transition-colors" href="#">Luxury Partners</a>
+<a class="hover:text-white transition-colors" href="#">Careers</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Floating WhatsApp FAB -->
+<a class="fixed bottom-8 right-8 z-[100] bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all animate-pulse" href="https://wa.me/910000000000">
+<span class="material-symbols-outlined text-4xl">chat</span>
+</a>
+<script>
+        // Navbar behavior on scroll
+        const nav = document.getElementById('main-nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2', 'shadow-md');
+                nav.classList.remove('py-4', 'shadow-sm');
+            } else {
+                nav.classList.add('py-4', 'shadow-sm');
+                nav.classList.remove('py-2', 'shadow-md');
+            }
+        });
+
+        // Simple observer for reveal animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.glass-card, .masonry-item').forEach(el => {
+            el.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+            observer.observe(el);
+        });
+    </script>
+</body></html>

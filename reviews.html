@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link rel="stylesheet" href="styles.css"/>
+<title>Reviews &amp; Testimonials | SAINATH TRAVELS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "inverse-on-surface": "#eff1f4",
+                    "on-tertiary-fixed": "#001a41",
+                    "outline": "#737780",
+                    "on-primary-fixed-variant": "#1f477b",
+                    "primary": "#001e40",
+                    "surface-dim": "#d8dadd",
+                    "on-primary-fixed": "#001b3c",
+                    "on-secondary-fixed-variant": "#004f58",
+                    "surface-container-high": "#e6e8eb",
+                    "sky-gradient-start": "#003366",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#00316e",
+                    "surface-bright": "#f7f9fc",
+                    "error": "#ba1a1a",
+                    "primary-fixed": "#d5e3ff",
+                    "on-tertiary-container": "#639aff",
+                    "tertiary": "#001d46",
+                    "sky-gradient-end": "#007AFF",
+                    "primary-container": "#003366",
+                    "on-background": "#191c1e",
+                    "on-surface-variant": "#43474f",
+                    "surface-tint": "#3a5f94",
+                    "on-secondary-container": "#00616d",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f2f4f7",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#006875",
+                    "outline-variant": "#c3c6d1",
+                    "tertiary-fixed": "#d8e2ff",
+                    "inverse-primary": "#a7c8ff",
+                    "secondary-container": "#00e3fd",
+                    "on-primary-container": "#799dd6",
+                    "surface-container": "#eceef1",
+                    "on-secondary-fixed": "#001f24",
+                    "inverse-surface": "#2d3133",
+                    "primary-fixed-dim": "#a7c8ff",
+                    "surface": "#f7f9fc",
+                    "on-surface": "#191c1e",
+                    "surface-variant": "#e0e3e6",
+                    "deep-navy": "#001F3F",
+                    "secondary-fixed": "#9cf0ff",
+                    "error-container": "#ffdad6",
+                    "glass-white": "rgba(255, 255, 255, 0.7)",
+                    "secondary-fixed-dim": "#00daf3",
+                    "surface-container-highest": "#e0e3e6",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed-dim": "#adc6ff",
+                    "on-tertiary-fixed-variant": "#004493",
+                    "background": "#f7f9fc"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-padding-desktop": "120px",
+                    "gutter": "24px",
+                    "base": "8px",
+                    "section-padding-mobile": "64px",
+                    "margin-safe": "40px"
+            },
+            "fontFamily": {
+                    "label-md": ["Manrope"],
+                    "headline-md": ["Manrope"],
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Manrope"],
+                    "display-lg": ["Manrope"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 20px 40px rgba(0, 51, 102, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-secondary-container/30">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-glass-white backdrop-blur-md dark:bg-primary/80 border-b border-white/30 dark:border-white/10 shadow-sm transition-all duration-300">
+<nav class="flex justify-between items-center px-gutter py-4 max-w-7xl mx-auto">
+<div class="font-display-lg text-headline-md tracking-tighter text-primary dark:text-on-primary">
+                SAINATH TRAVELS
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="index.html">Home</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="services.html">Services</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="destinations.html">Destinations</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-secondary-container dark:text-secondary-fixed font-bold border-b-2 border-secondary-container transition-all duration-300" href="reviews.html">Reviews</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="contact.html">Contact</a>
+</div>
+<button class="bg-gradient-to-r from-sky-gradient-start to-sky-gradient-end text-on-primary px-6 py-2.5 rounded-full font-label-md text-label-md uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all shadow-lg">
+                Book Now
+            </button>
+</nav>
+</header>
+<main class="pt-32 pb-section-padding-desktop">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-gutter mb-16">
+<div class="text-center space-y-4">
+<span class="inline-block py-1 px-4 rounded-full bg-secondary-container/20 text-secondary font-label-md text-label-md uppercase">Our Legacy of Excellence</span>
+<h1 class="font-display-lg text-display-lg text-primary leading-tight">The Voices of <br/><span class="text-secondary">Elite Exploration.</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Discover why high-net-worth travelers choose Sainath Travels for their bespoke global journeys.</p>
+</div>
+</section>
+<!-- Stats and Rating Summary -->
+<section class="max-w-7xl mx-auto px-gutter mb-20">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter items-center glass-card p-10 rounded-2xl">
+<!-- Main Rating -->
+<div class="flex flex-col items-center lg:items-start space-y-2 border-b lg:border-b-0 lg:border-r border-outline-variant pb-8 lg:pb-0 lg:pr-8">
+<span class="font-display-lg text-display-lg text-primary">4.9</span>
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Based on 1,248 global reviews</p>
+<div class="flex items-center gap-2 mt-4 text-secondary font-label-md">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>100% Verified Experiences</span>
+</div>
+</div>
+<!-- Rating Bars -->
+<div class="space-y-3 px-0 lg:px-8">
+<div class="flex items-center gap-4">
+<span class="font-label-md text-label-md w-4">5</span>
+<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[92%]"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant w-10 text-right">92%</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-label-md text-label-md w-4">4</span>
+<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[6%]"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant w-10 text-right">6%</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-label-md text-label-md w-4">3</span>
+<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[1%]"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant w-10 text-right">1%</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-label-md text-label-md w-4">2</span>
+<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[0.5%]"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant w-10 text-right">&lt;1%</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-label-md text-label-md w-4">1</span>
+<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[0.5%]"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant w-10 text-right">&lt;1%</span>
+</div>
+</div>
+<!-- CTA -->
+<div class="flex flex-col items-center lg:items-end space-y-4">
+<p class="font-body-md text-body-md text-on-surface-variant text-center lg:text-right">Share your own Sainath Travels journey with our community.</p>
+<button class="w-full lg:w-auto bg-primary text-on-primary px-8 py-3 rounded-full font-label-md text-label-md uppercase tracking-widest hover:bg-deep-navy transition-all transform hover:-translate-y-1 shadow-md">
+                        Write a Review
+                    </button>
+</div>
+</div>
+</section>
+<!-- Bento Reviews Grid -->
+<section class="max-w-7xl mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Featured Review (Wide) -->
+<div class="md:col-span-2 glass-card rounded-2xl p-10 flex flex-col md:flex-row gap-8 items-start group hover:border-secondary/30 transition-colors">
+<div class="w-full md:w-1/3 aspect-[4/5] rounded-xl overflow-hidden shadow-inner relative">
+<img alt="Alexander Grant" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A sophisticated male traveler in his 40s standing on a balcony overlooking the Amalfi Coast at sunset. He is wearing high-end linen clothing and holds a crystal glass. The lighting is warm and golden, casting long shadows across the Mediterranean architecture. The overall aesthetic is one of quiet luxury and serene global exploration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFVLXinBYfdNaDkwMJmfbgJijF1kT_YGo6AUjAj0XnXvWmdmTOGbaoWJT6vFwjHgjrNuyoOhiGHef712DR7DPaUkKv-gGPB4o_nNiUCIvky7FkgYuI-JvheSXBFeX2QZNw_KxmkPNbNT7luxpYP6vgPcZg54YEHYbc_3LoyAnSwt2UUpVP5_WRyXRrCc2RhfCMNL_gLOuXUasma0aRV69Fn0kPCMDC_sd8Y22ym5NsbFYMv2WWHtt18veskAIVDAb6DJvqxNNFxj15"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<p class="font-label-md text-label-md opacity-80">Amalfi Coast, Italy</p>
+</div>
+</div>
+<div class="flex-1 space-y-4">
+<div class="flex justify-between items-start">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant italic">2 weeks ago</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">"The definition of white-glove service."</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        Sainath Travels managed our 10-year anniversary trip across the Mediterranean. From private yacht transfers to exclusive vineyard dinners that aren't open to the public, every detail was orchestrated with surgical precision. They don't just book trips; they craft legacies of memories.
+                    </p>
+<div class="pt-4 flex items-center gap-4">
+<div class="space-y-1">
+<h4 class="font-label-md text-label-md text-primary uppercase">Alexander Grant</h4>
+<p class="text-[12px] font-label-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+                                VERIFIED CENTURION MEMBER
+                            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Standard Review 1 -->
+<div class="glass-card rounded-2xl p-8 space-y-6 hover:-translate-y-2 transition-transform">
+<div class="flex justify-between items-center">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-[14px] font-label-md text-secondary">Verified Trip</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed">
+                    "Our safari in Tanzania was beyond expectations. The local knowledge Sainath possesses is unmatched. We felt safe, pampered, and truly connected to the wild."
+                </p>
+<div class="flex items-center gap-4 border-t border-outline-variant pt-6">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img alt="Sophia Martinez" class="w-full h-full object-cover" data-alt="A close-up professional portrait of a woman in her late 30s with a bright, confident smile. She is in a high-end corporate setting with soft, out-of-focus city lights in the background. The lighting is flattering and professional, utilizing a cool-toned modern palette that matches the premium travel brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhazeqIMCGhh_6WJuGBechZrNJlCiYnm2o4HGbCPdfX-l8Z1RvdUfTsIQqwoxXiQ8KxQnZeFB_tN0FHzreQlqar5PsyG2R00fcu2MOA9OKf4-iJtzaVWZPC8dxb8YpikJLcNYtuQLnEhtWZaymgoy25L7CiAoxLkvAuBqjk-SXxqdoeDaaqXMTyhE9cKKI0rG-01r0Q5AS8toOjWtj1KJS_dHw50Zpe8Tu09T0ZmNDm5fsgJZGSgZkAJ9vUVgUIy0P0BIWUM0rJmrU"/>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">Sophia Martinez</h4>
+<p class="text-[12px] font-label-md text-on-surface-variant">CEO, TechForward</p>
+</div>
+</div>
+</div>
+<!-- Standard Review 2 -->
+<div class="glass-card rounded-2xl p-8 space-y-6 hover:-translate-y-2 transition-transform">
+<div class="flex justify-between items-center">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-[14px] font-label-md text-secondary">Verified Trip</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed">
+                    "The Tokyo-Kyoto expedition was flawless. The private tour of the Imperial Palace and the Omakase experience they secured was the highlight of our year."
+                </p>
+<div class="flex items-center gap-4 border-t border-outline-variant pt-6">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img alt="David Chen" class="w-full h-full object-cover" data-alt="A portrait of a distinguished man in his early 50s with silver hair, wearing a tailored navy blazer. He is standing in a minimalist, glass-walled office with a view of a modern skyline. The image uses a clean, high-contrast lighting setup to emphasize a sophisticated and dependable persona." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBuHfGjpDGpdrf6046FQCrywdJSo_HlxfyyFMR4IQ3yYh--NQhgbf5Qc3QX_UzVLOPiWlnubBzg6FyD9q9yqLscL7sxfASxXmQQC9Ceflf2G-gj5PtT8BxRGJLDz4qssvTqktYhBRMFXyDe2LJXhHhOgOHTlZqqhzEux5BQXplAOQpts5e10xH-l2xpLhntNQ8_e6Ppnu4MmWuL_UuKLOUGB107co6zecfDEg2AEnBdyPa1JcYsh4rvzgiSXPkhL01smvU7BE3HxiS"/>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">David Chen</h4>
+<p class="text-[12px] font-label-md text-on-surface-variant">Venture Partner</p>
+</div>
+</div>
+</div>
+<!-- Standard Review 3 -->
+<div class="glass-card rounded-2xl p-8 space-y-6 hover:-translate-y-2 transition-transform">
+<div class="flex justify-between items-center">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-[14px] font-label-md text-secondary">Verified Trip</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed">
+                    "Seamless travel across three countries in ten days with zero friction. The private jet logistics were handled perfectly. Highly recommend their services."
+                </p>
+<div class="flex items-center gap-4 border-t border-outline-variant pt-6">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img alt="Elena Rossi" class="w-full h-full object-cover" data-alt="A stylish woman with short dark hair and elegant glasses, looking directly at the camera with a subtle, knowledgeable smile. She is in an upscale architectural setting with clean lines and soft lighting. The visual style is crisp and modern, emphasizing transparency and luxury travel expertise." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_l6O4T3UNZpjkH8no8wKt3d_ngt5rUoiH_VWVDiJeUuHWXBMXPrqF55kZDrDHZyFtZ_BJ5YPtdR8qAHu8jK8JhrQZYxyrjLOAn_79xP0g1nIgzaJXm4WuPMLx3t63B7e5lBc9xTm6_ZCG74b6j2o8sMmGuoy_XJ7vcORZkYLI7_OtrheYi58a1zCuLiiwop3_7v-2KmG2NhmUCJATCxCW1ghcZt4B2gjTB-Ok_ldWCP2Dki0aVBIp8EnjTC9G5kML5mHwvv2kOdYw"/>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">Elena Rossi</h4>
+<p class="text-[12px] font-label-md text-on-surface-variant">Philanthropist</p>
+</div>
+</div>
+</div>
+<!-- Review with Image Gallery -->
+<div class="lg:col-span-3 glass-card rounded-2xl p-10 grid grid-cols-1 lg:grid-cols-2 gap-10">
+<div class="space-y-6">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">A Swiss Alps Winter Wonderland</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        The chalet they sourced in St. Moritz was a masterpiece of architecture. Sainath even arranged a private instructor for our children and a world-class chef who catered to our specific dietary needs. It's the small, invisible touches that make them the best in the industry.
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-label-md">
+                            BM
+                        </div>
+<div>
+<h4 class="font-label-md text-label-md text-primary uppercase">The Miller Family</h4>
+<p class="text-[12px] font-label-md text-on-surface-variant italic">Trip to Switzerland, Dec 2023</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 h-64 md:h-80 lg:h-auto">
+<img alt="Chalet Interior" class="w-full h-full object-cover rounded-xl shadow-md" data-alt="A wide cinematic shot of a luxury mountain chalet in the Swiss Alps, surrounded by deep snow and tall pine trees. The interior lights glow warmly against the twilight blue of the snow-covered landscape. The image captures a sense of elite comfort and secluded winter luxury in a modern, high-key photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4LgyxVsw-6-f2mHQZnntXxM-kI9wXTr3tePpUiQOhJVnh689AqYORQufoT3ujvM7Q6FMXJMpvB3Kf0676n4rxZ9D7pcIvRWD0nyuXhkNdEsQx4RwMpblkfx5hFi5LtKaQti9mYMrqn0hRFKcvLwsFlKC9eUzHjs-x6goiY1pJRLr0v0XQL6ERtTxTRkbT2m4jOmtd2bN1k6uQuPZM7tPlY4kHcVbr7yDiT28RIaJgRomxwE1nrw_wTyOeldj4zkjjOtCBwQ6LMMvx"/>
+<img alt="Alpine View" class="w-full h-full object-cover rounded-xl shadow-md" data-alt="A serene landscape of snow-capped mountains reflected in a crystal-clear alpine lake. The lighting is crisp morning light, highlighting the textures of the rock and the purity of the environment. The color palette is dominated by whites, cool blues, and deep navys, maintaining the brand's visual identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1LmNOoHkfbt8yKkNO4KXEiZzk9RUMgJVtc5B1ELhyLT3hkTo-CDaKXftzMfW2SlPwYB2sz8ftuDfZkNpmSBud8FVpFeXhVLALTywaUwAXu5qB8p_8xdJJ_XiAu6iXEF5QZ3siq1peikl1FZJ1po3q1I8rNJqkQkZb0MN_9n0EnfVb-5T7VLuBqM5Wp5V8hYHaGL4LuU0KPngpS5yZw1ugJmM-24oMN0figT0Bd0Z8SeNP7c0TpioHht7lnEkvBHQHGHlT0bh2ib2X"/>
+</div>
+</div>
+</section>
+<!-- Write a Review Form (Modal-style but inline) -->
+<section class="max-w-3xl mx-auto px-gutter mt-section-padding-desktop">
+<div class="glass-card rounded-2xl overflow-hidden">
+<div class="bg-primary px-10 py-8">
+<h2 class="font-headline-md text-headline-md text-on-primary">Write Your Review</h2>
+<p class="text-on-primary-container font-body-md opacity-90 mt-2">Help others discover the extraordinary.</p>
+</div>
+<form class="p-10 space-y-8">
+<div class="space-y-4">
+<label class="font-label-md text-label-md text-primary uppercase tracking-wider block">How would you rate your experience?</label>
+<div class="flex gap-4">
+<!-- Simple JS for star interaction -->
+<div class="flex gap-1 text-outline-variant cursor-pointer" id="rating-stars">
+<span class="material-symbols-outlined text-3xl hover:text-secondary-container transition-colors" data-star="1">star</span>
+<span class="material-symbols-outlined text-3xl hover:text-secondary-container transition-colors" data-star="2">star</span>
+<span class="material-symbols-outlined text-3xl hover:text-secondary-container transition-colors" data-star="3">star</span>
+<span class="material-symbols-outlined text-3xl hover:text-secondary-container transition-colors" data-star="4">star</span>
+<span class="material-symbols-outlined text-3xl hover:text-secondary-container transition-colors" data-star="5">star</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-primary uppercase tracking-wider block">Full Name</label>
+<input class="w-full bg-transparent border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-secondary transition-all py-2 font-body-md" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-primary uppercase tracking-wider block">Email Address</label>
+<input class="w-full bg-transparent border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-secondary transition-all py-2 font-body-md" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-primary uppercase tracking-wider block">Review Title</label>
+<input class="w-full bg-transparent border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-secondary transition-all py-2 font-body-md" placeholder="e.g. Unforgettable Safari in Serengeti" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-primary uppercase tracking-wider block">Your Detailed Feedback</label>
+<textarea class="w-full bg-transparent border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-secondary transition-all py-2 font-body-md resize-none" placeholder="Describe the service, the destinations, and the moments that stood out..." rows="4"></textarea>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 px-6 py-3 rounded-lg border-2 border-dashed border-outline-variant text-on-surface-variant hover:border-secondary hover:text-secondary transition-all group" type="button">
+<span class="material-symbols-outlined">add_a_photo</span>
+<span class="font-label-md">Add Photos</span>
+</button>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-60">Max 5 images (JPG, PNG)</p>
+</div>
+<div class="pt-4 border-t border-outline-variant flex justify-between items-center">
+<div class="flex items-center gap-3">
+<input class="rounded border-outline-variant text-secondary focus:ring-secondary" id="verify" type="checkbox"/>
+<label class="font-body-md text-body-md text-on-surface-variant" for="verify">I verify this review is based on my actual travel experience.</label>
+</div>
+<button class="bg-gradient-to-r from-sky-gradient-start to-sky-gradient-end text-on-primary px-10 py-4 rounded-full font-label-md text-label-md uppercase tracking-widest hover:scale-105 active:scale-95 transition-all shadow-xl">
+                            Submit Review
+                        </button>
+</div>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-deep-navy">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter py-section-padding-mobile md:py-12 max-w-7xl mx-auto">
+<div class="font-headline-md text-headline-md text-on-primary mb-8 md:mb-0">
+                SAINATH TRAVELS
+            </div>
+<div class="flex flex-wrap justify-center gap-8 font-body-md text-body-md text-on-primary-container">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-white transition-colors" href="#">Luxury Partners</a>
+<a class="hover:text-white transition-colors" href="#">Careers</a>
+</div>
+<div class="mt-8 md:mt-0 font-body-md text-body-md text-on-primary-container">
+                © 2024 SAINATH TRAVELS. Elite Global Experiences.
+            </div>
+</div>
+</footer>
+<script>
+        // Simple star rating interaction
+        const starContainer = document.getElementById('rating-stars');
+        const stars = starContainer.querySelectorAll('[data-star]');
+
+        stars.forEach(star => {
+            star.addEventListener('click', () => {
+                const rating = parseInt(star.getAttribute('data-star'));
+                stars.forEach((s, index) => {
+                    if (index < rating) {
+                        s.style.fontVariationSettings = "'FILL' 1";
+                        s.classList.add('text-secondary-container');
+                        s.classList.remove('text-outline-variant');
+                    } else {
+                        s.style.fontVariationSettings = "'FILL' 0";
+                        s.classList.remove('text-secondary-container');
+                        s.classList.add('text-outline-variant');
+                    }
+                });
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2', 'bg-white/90');
+                header.classList.remove('py-4', 'bg-glass-white');
+            } else {
+                header.classList.add('py-4', 'bg-glass-white');
+                header.classList.remove('py-2', 'bg-white/90');
+            }
+        });
+    </script>
+</body></html>
