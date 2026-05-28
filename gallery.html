@@ -9,6 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Inter:wght@400;500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Manrope:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script src="script.js"></script>
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -144,8 +145,8 @@
 <body class="bg-surface font-body-md text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
 <!-- TopNavBar -->
 <nav class="fixed top-0 w-full z-50 bg-glass-white backdrop-blur-md dark:bg-primary/80 border-b border-white/30 dark:border-white/10 shadow-sm transition-all duration-300">
-<div class="flex justify-between items-center px-gutter py-4 max-w-7xl mx-auto">
-<div class="font-display-lg text-headline-md tracking-tighter text-primary dark:text-on-primary">SAINATH TRAVELS</div>
+<div class="flex justify-between items-center px-gutter py-4 max-w-7xl mx-auto w-full">
+<a href="index.html" class="font-display-lg text-xl sm:text-2xl md:text-headline-md tracking-tighter text-primary dark:text-on-primary">SAINATH TRAVELS</a>
 <div class="hidden md:flex gap-8 items-center">
 <a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="index.html">Home</a>
 <a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="services.html">Services</a>
@@ -154,15 +155,35 @@
 <a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="reviews.html">Reviews</a>
 <a class="font-label-md text-label-md uppercase tracking-wider text-primary dark:text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="contact.html">Contact</a>
 </div>
-<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md text-label-md uppercase tracking-widest scale-95 active:scale-90 transition-transform hover:bg-secondary transition-colors">
+<div class="flex items-center gap-4">
+<button class="hidden md:block bg-primary text-on-primary px-6 py-2 rounded-full font-label-md text-label-md uppercase tracking-widest scale-95 active:scale-90 transition-transform hover:bg-secondary transition-colors">
                 Book Now
             </button>
+<!-- Hamburger Menu Button -->
+<button id="hamburger" class="md:hidden flex flex-col justify-center items-center w-10 h-10 gap-1.5 focus:outline-none z-50" aria-label="Toggle Menu">
+    <span class="w-6 h-0.5 bg-primary dark:bg-on-primary transition-all duration-300 origin-center" id="ham-top"></span>
+    <span class="w-6 h-0.5 bg-primary dark:bg-on-primary transition-all duration-300" id="ham-middle"></span>
+    <span class="w-6 h-0.5 bg-primary dark:bg-on-primary transition-all duration-300 origin-center" id="ham-bottom"></span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="fixed inset-x-0 top-[72px] bg-white/95 backdrop-blur-lg dark:bg-primary/95 border-b border-primary/10 dark:border-b-white/10 shadow-lg md:hidden transition-all duration-300 ease-in-out transform -translate-y-full opacity-0 pointer-events-none z-40">
+    <nav class="flex flex-col p-6 gap-4 font-label-md text-label-md text-center">
+        <a class="py-2.5 hover:text-secondary-container transition-colors uppercase tracking-wider text-primary dark:text-on-primary border-b border-primary/5 dark:border-white/5" href="index.html">Home</a>
+        <a class="py-2.5 hover:text-secondary-container transition-colors uppercase tracking-wider text-primary dark:text-on-primary border-b border-primary/5 dark:border-white/5" href="services.html">Services</a>
+        <a class="py-2.5 hover:text-secondary-container transition-colors uppercase tracking-wider text-primary dark:text-on-primary border-b border-primary/5 dark:border-white/5" href="destinations.html">Destinations</a>
+        <a class="py-2.5 hover:text-secondary-container transition-colors uppercase tracking-wider text-primary dark:text-on-primary border-b border-primary/5 dark:border-white/5 font-bold text-secondary dark:text-secondary-fixed" href="gallery.html">Gallery</a>
+        <a class="py-2.5 hover:text-secondary-container transition-colors uppercase tracking-wider text-primary dark:text-on-primary border-b border-primary/5 dark:border-white/5" href="reviews.html">Reviews</a>
+        <a class="py-2.5 hover:text-secondary-container transition-colors uppercase tracking-wider text-primary dark:text-on-primary border-b border-primary/5 dark:border-white/5" href="contact.html">Contact</a>
+        <button class="mt-2 w-full py-3.5 rounded-full bg-primary text-on-primary px-6 py-2 rounded-full font-label-md text-label-md uppercase tracking-widest hover:bg-secondary transition-colors shadow-md">Book Now</button>
+    </nav>
 </div>
 </nav>
 <!-- Hero Section -->
 <header class="pt-40 pb-20 px-gutter max-w-7xl mx-auto text-center">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-[0.3em] mb-4 block">Visual Journeys</span>
-<h1 class="font-display-lg text-display-lg text-primary mb-6">The Elite Gallery</h1>
+<h1 class="font-display-lg text-4xl sm:text-5xl md:text-display-lg text-primary mb-6">The Elite Gallery</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
             A curated collection of cinematic moments from the world's most exclusive destinations. Every frame tells a story of sophistication and soul-stirring adventure.
         </p>

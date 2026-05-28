@@ -4,6 +4,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>SAINATH TRAVELS | Elite Global Experiences</title>
+<link rel="stylesheet" href="styles.css"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
@@ -149,8 +150,8 @@
 <body class="bg-background font-body-md text-on-background selection:bg-secondary-container selection:text-on-secondary-container">
 <!-- TopNavBar -->
 <header class="fixed top-0 w-full z-50 nav-glass border-b border-white/30 shadow-sm transition-all duration-300" id="main-nav">
-<div class="flex justify-between items-center px-gutter py-4 max-w-7xl mx-auto">
-<a class="font-display-lg text-headline-md tracking-tighter text-primary" href="#">SAINATH TRAVELS</a>
+<div class="flex justify-between items-center px-gutter py-4 max-w-7xl mx-auto w-full">
+<a class="font-display-lg text-xl sm:text-2xl md:text-headline-md tracking-tighter text-primary" href="#">SAINATH TRAVELS</a>
 <nav class="hidden md:flex gap-8 items-center">
 <a class="font-label-md text-label-md uppercase tracking-wider text-on-secondary-container font-bold border-b-2 border-secondary-container" href="index.html">Home</a>
 <a class="font-label-md text-label-md uppercase tracking-wider text-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="services.html">Services</a>
@@ -159,9 +160,28 @@
 <a class="font-label-md text-label-md uppercase tracking-wider text-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="reviews.html">Reviews</a>
 <a class="font-label-md text-label-md uppercase tracking-wider text-primary opacity-80 hover:opacity-100 hover:text-secondary-container transition-all duration-300" href="contact.html">Contact</a>
 </nav>
-<button class="btn-gradient text-white px-6 py-2.5 rounded-full font-label-md text-label-md uppercase tracking-wide scale-95 active:scale-90 transition-transform">
+<div class="flex items-center gap-4">
+<button class="hidden md:block btn-gradient text-white px-6 py-2.5 rounded-full font-label-md text-label-md uppercase tracking-wide scale-95 active:scale-90 transition-transform">
                 Book Now
             </button>
+<button id="hamburger" class="md:hidden flex flex-col justify-center items-center w-10 h-10 gap-1.5 focus:outline-none z-50" aria-label="Toggle Menu">
+    <span class="w-6 h-0.5 bg-primary transition-all duration-300 origin-center" id="ham-top"></span>
+    <span class="w-6 h-0.5 bg-primary transition-all duration-300" id="ham-middle"></span>
+    <span class="w-6 h-0.5 bg-primary transition-all duration-300 origin-center" id="ham-bottom"></span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="fixed inset-x-0 top-[72px] bg-white/95 backdrop-blur-lg border-b border-primary/10 shadow-lg md:hidden transition-all duration-300 ease-in-out transform -translate-y-full opacity-0 pointer-events-none z-40">
+    <nav class="flex flex-col p-6 gap-4 font-label-md text-label-md text-center">
+        <a class="py-2.5 hover:text-secondary-container transition-colors uppercase tracking-wider text-primary border-b border-primary/5 font-bold text-secondary" href="index.html">Home</a>
+        <a class="py-2.5 hover:text-secondary-container transition-colors uppercase tracking-wider text-primary border-b border-primary/5" href="services.html">Services</a>
+        <a class="py-2.5 hover:text-secondary-container transition-colors uppercase tracking-wider text-primary border-b border-primary/5" href="destinations.html">Destinations</a>
+        <a class="py-2.5 hover:text-secondary-container transition-colors uppercase tracking-wider text-primary border-b border-primary/5" href="gallery.html">Gallery</a>
+        <a class="py-2.5 hover:text-secondary-container transition-colors uppercase tracking-wider text-primary border-b border-primary/5" href="reviews.html">Reviews</a>
+        <a class="py-2.5 hover:text-secondary-container transition-colors uppercase tracking-wider text-primary border-b border-primary/5" href="contact.html">Contact</a>
+        <button class="mt-2 w-full py-3.5 rounded-full btn-gradient text-white font-label-md text-label-md uppercase tracking-wider shadow-md">Book Now</button>
+    </nav>
 </div>
 </header>
 <!-- Hero Section -->
@@ -171,17 +191,17 @@
 <div class="absolute inset-0 bg-gradient-to-b from-primary/30 via-transparent to-background"></div>
 </div>
 <div class="relative z-10 text-center max-w-4xl px-gutter">
-<h1 class="font-display-lg text-display-lg text-white mb-6 drop-shadow-2xl">
+<h1 class="font-display-lg text-4xl sm:text-5xl md:text-display-lg text-white mb-6 drop-shadow-2xl">
                 Explore The World With <span class="text-secondary-container">Trusted</span> Travel Experts
             </h1>
-<p class="font-body-lg text-body-lg text-white/90 mb-10 max-w-2xl mx-auto drop-shadow-md">
+<p class="font-body-lg text-base sm:text-body-lg text-white/90 mb-10 max-w-2xl mx-auto drop-shadow-md">
                 Affordable Flights, Tours, Hotels &amp; Documentation Services. Your journey to excellence starts here.
             </p>
-<div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-<a class="btn-gradient text-white px-10 py-4 rounded-full font-label-md text-label-md uppercase tracking-widest flex items-center gap-2 shadow-xl" href="#booking">
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center w-full px-4 sm:px-0">
+<a class="w-full sm:w-auto text-center justify-center btn-gradient text-white px-8 py-3.5 sm:px-10 sm:py-4 rounded-full font-label-md text-label-md uppercase tracking-widest flex items-center gap-2 shadow-xl" href="#booking">
                     Book Now <span class="material-symbols-outlined">north_east</span>
 </a>
-<a class="glass-white px-10 py-4 rounded-full font-label-md text-label-md uppercase tracking-widest text-primary flex items-center gap-2 border border-white/50 hover:bg-white transition-all shadow-xl" href="https://wa.me/910000000000">
+<a class="w-full sm:w-auto text-center justify-center glass-white px-8 py-3.5 sm:px-10 sm:py-4 rounded-full font-label-md text-label-md uppercase tracking-widest text-primary flex items-center gap-2 border border-white/50 hover:bg-white transition-all shadow-xl" href="https://wa.me/910000000000">
                     WhatsApp Us <span class="material-symbols-outlined">chat</span>
 </a>
 </div>
@@ -191,7 +211,7 @@
 </div>
 </section>
 <!-- Sainath Tours and Travels Info (Google Maps Data) -->
-<section class="max-w-2xl mx-auto my-12 p-6 bg-white rounded-xl shadow-lg border">
+<section class="max-w-2xl mx-4 sm:mx-auto my-12 p-6 bg-white rounded-xl shadow-lg border">
     <h2 class="text-2xl font-bold mb-2">SAINATH TOURS AND TRAVELS</h2>
     <div class="mb-2">Shop No G-15, Prathavi Emeralld, Narhe Ambegaon Rd, Mokarwadi, Narhe, Pune, Maharashtra 411041</div>
     <div class="mb-2 font-semibold text-green-700">Open 24 hours</div>
@@ -509,7 +529,7 @@
 </div>
 </div>
 </div>
-<div class="glass-card p-10 rounded-3xl">
+<div class="glass-card p-6 sm:p-10 rounded-3xl">
 <form action="#" class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="col-span-2 md:col-span-1">
 <label class="block text-sm font-bold text-primary mb-2">Full Name</label>
@@ -601,6 +621,7 @@
 <a class="fixed bottom-8 right-8 z-[100] bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all animate-pulse" href="https://wa.me/910000000000">
 <span class="material-symbols-outlined text-4xl">chat</span>
 </a>
+<script src="script.js"></script>
 <script>
         // Navbar behavior on scroll
         const nav = document.getElementById('main-nav');
